@@ -1,0 +1,2 @@
+period,source,campaign,ga4_sessions,ga4_lead_events,leads_unique,leads_done,dashboard_sessions,dashboard_leads,match_status,hypothesis,next_check
+2026-11-20..2026-12-17,instagram,backend_guide,11,0,1,0,,,mismatch,"GA4 session_start=11, но generate_lead в отчёте не виден; в таблице leads 1 заявка (status=new). Возможна задержка агрегации GA4 или несрабатывание обработчика generate_lead.","Проверить Realtime/DebugView после отправки формы; убедиться, что lead-form.js подключён и gtag определён; сверить request_id"
